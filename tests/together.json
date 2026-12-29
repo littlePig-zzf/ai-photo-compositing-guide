@@ -1,0 +1,32 @@
+{
+  "name": "together",
+  "createdAt": "2026-11-03T01:25:26.840Z",
+  "model": "nano-banana-2-1",
+  "provider": "kie",
+  "mode": "together",
+  "resolution": "1K",
+  "aspect": "4:3",
+  "quotedProductCredits": 10,
+  "appCreditsCharged": false,
+  "referenceSource": "AI-generated fictional adult portraits, product and cafe; not customer images.",
+  "references": [
+    {
+      "path": "../examples/woman.webp",
+      "displaySha256": "54c41002494086106d1d260d0ebe4b14f6d4b17f7bcaf9202f56a57e715bd2d9"
+    },
+    {
+      "path": "../examples/man.webp",
+      "displaySha256": "bc1c95cea98deaff2f627dd741f17d9079f10c9e0152b3e7f0e846e653451200"
+    }
+  ],
+  "details": "Create a relaxed photo of these two adults sitting at a cafe table. Keep both people distinct, with natural spacing and matching daylight.",
+  "fullPrompt": "Combine the people in the reference images into one natural group photograph. Keep each person distinct and recognizable. Use consistent perspective, scale, lighting and shadows. Do not blend their faces together. Include the people from all reference images.\nUser direction: Create a relaxed photo of these two adults sitting at a cafe table. Keep both people distinct, with natural spacing and matching daylight.",
+  "output": {
+    "path": "../examples/together-result.webp",
+    "width": 1200,
+    "height": 896,
+    "rawSha256": "ce2860ec1c8082b07e8838a9bc31eb236651f535fac8f29873f4614d3ac46c7a",
+    "displaySha256": "78161def248109c02dff1f894b1a786bfbe8f33c50f8036c718e79a8db552d34"
+  },
+  "processing": "WebP encoding only; no compositing or retouching."
+}

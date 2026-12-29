@@ -1,0 +1,32 @@
+{
+  "name": "add-person",
+  "createdAt": "2026-11-03T01:25:14.984Z",
+  "model": "nano-banana-2-1",
+  "provider": "kie",
+  "mode": "add-person",
+  "resolution": "1K",
+  "aspect": "4:3",
+  "quotedProductCredits": 10,
+  "appCreditsCharged": false,
+  "referenceSource": "AI-generated fictional adult portraits, product and cafe; not customer images.",
+  "references": [
+    {
+      "path": "../examples/cafe.webp",
+      "displaySha256": "c04c4ab24b6da413df5cdb5c27dce2ac15c8b94e30d95308424691a9b5aa2a04"
+    },
+    {
+      "path": "../examples/woman.webp",
+      "displaySha256": "54c41002494086106d1d260d0ebe4b14f6d4b17f7bcaf9202f56a57e715bd2d9"
+    }
+  ],
+  "details": "Seat the woman from Image 2 in the left chair of the cafe in Image 1. Keep the table, window and room layout, and match the soft daylight.",
+  "fullPrompt": "Use image 1 as the base photograph. Add the person from image 2, and people from any further reference images, to that scene. Keep the existing people and composition as much as possible. Match perspective, scale, lighting and shadows; keep each person distinct and recognizable.\nUser direction: Seat the woman from Image 2 in the left chair of the cafe in Image 1. Keep the table, window and room layout, and match the soft daylight.",
+  "output": {
+    "path": "../examples/add-person-result.webp",
+    "width": 1200,
+    "height": 896,
+    "rawSha256": "977a0d43c19496c9bfb5ea2f1aef89803019ec49ac4142e33f04c8623e00f44b",
+    "displaySha256": "076c377b50fed40bec0e41a15209c617d577d05354244941cecf576c70e0271a"
+  },
+  "processing": "WebP encoding only; no compositing or retouching."
+}
